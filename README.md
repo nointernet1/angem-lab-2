@@ -36,10 +36,7 @@ Vector4 clip = multiplyMatrixVector(projection, camera);
 
 Размер изображений — 800×600 пикселей.
 
-![Анимация вращения куба](docs/cube_rotation.gif)
-<p align="center">
-    <img src="docs/cube_rotation.gif" width="500">
-</p>
+![Вращение куба](docs/cube_rotation.gif)
 
 ## Сборка и запуск
 
